@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Beam Picker",
+  "version": "1.0.0",
+  "description": "Select a localhost element and copy a minimal coding brief.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {"default_title": "Pick an element"},
+  "background": {"service_worker": "background.js"}
+}
